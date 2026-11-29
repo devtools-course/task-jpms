@@ -25,7 +25,7 @@ IMPORTANT: All sources use java 25. The resulting bytecode must target java 25 t
 
 Subdirectory: `compilation`
 
-Update the sources so that they are assembled in a Java module `dt.jpms.bee`. The module must allow full reflective access to `CarpenterBee` and `MiningBee` and restricted access (only public & protected members) to `Bee`. `Bumblebee` and `Honeybee` must be inaccessible.
+Update the sources so that they are assembled in a Java module `dt.jpms.bee`. The module must allow full reflective access to `Bumblebee` and `Honeybee` and restricted access (only public & protected members) to `Bee`. `CarpenterBee` and `MiningBee` must be inaccessible.
 
 Create a `build.sh` script which compiles the module and packages it into a `bee.jar` file. The file must be saved to the provided directory (`$1`).
 
